@@ -46,3 +46,5 @@ app.*.map.json
 
 # local environment files
 .env
+# Firebase service account key
+server/firebase-service-account.json
