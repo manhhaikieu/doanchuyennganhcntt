@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743338394955",
+    "project_id": "smart-travel-app-e58c1",
+    "storage_bucket": "smart-travel-app-e58c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743338394955:android:d60ae797a7d62bdca914ce",
+        "android_client_info": {
+          "package_name": "com.example.smart_travel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDctaDaMKMxVJsN3LnUjoqzx_t8lar51o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1 @@
+Backup placeholder - original corrupted sections will be fixed. (Optional backup; real code changes applied separately.)

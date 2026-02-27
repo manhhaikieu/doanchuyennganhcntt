@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Travel - Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Smart Travel</h2>
+                <p>Admin Dashboard</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-page="overview">
+                    <span class="icon">📊</span>
+                    Tổng quan
+                </a>
+                
+                <div class="nav-group">
+                    <a href="#" class="nav-item" data-page="tours">
+                        <span class="icon">🗺️</span>
+                        Tours
+                        <span class="arrow">▼</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem" data-page="tours">Danh sách Tours</a>
+                        <a href="#" class="nav-subitem" data-page="tour-bookings">Danh sách Đặt Tour</a>
+                    </div>
+                </div>
+                
+                <div class="nav-group">
+                    <a href="#" class="nav-item">
+                        <span class="icon">🏨</span>
+                        <span>Khách sạn</span>
+                        <span class="arrow">▼</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem" data-page="hotels">Danh sách Khách sạn</a>
+                        <a href="#" class="nav-subitem" data-page="hotel-bookings">Đặt Khách sạn</a>
+                    </div>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item">
+                        <span class="icon">🏡</span>
+                        <span>Homestay</span>
+                        <span class="arrow">▼</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem" data-page="homestays">Danh sách Homestay</a>
+                        <a href="#" class="nav-subitem" data-page="homestay-bookings">Đặt Homestay</a>
+                    </div>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item">
+                        <span class="icon">🛏️</span>
+                        <span>Nhà nghỉ</span>
+                        <span class="arrow">▼</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem" data-page="motels">Danh sách Nhà nghỉ</a>
+                        <a href="#" class="nav-subitem" data-page="motel-bookings">Đặt Nhà nghỉ</a>
+                    </div>
+                </div>
+                
+                <div class="nav-group">
+                    <a href="#" class="nav-item" data-page="flights">
+                        <span class="icon">✈️</span>
+                        Chuyến bay
+                        <span class="arrow">▼</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem" data-page="flights">Danh sách Chuyến bay</a>
+                        <a href="#" class="nav-subitem" data-page="flight-bookings">Đặt Chuyến bay</a>
+                    </div>
+                </div>
+                
+                <a href="#" class="nav-item" data-page="deals">
+                    <span class="icon">🎁</span>
+                    Ưu đãi
+                </a>
+                
+                <a href="#" class="nav-item" data-page="users">
+                    <span class="icon">👥</span>
+                    Người dùng
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1 id="page-title">Tổng quan</h1>
+                <div class="user-info">
+                    <span>Admin</span>
+                    <button class="btn-logout">Đăng xuất</button>
+                </div>
+            </header>
+
+            <div class="content" id="content">
+                <!-- Content will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Load modules in order: utilities first, then features, then main app -->
+    <script src="utils.js"></script>
+    <script src="tours.js"></script>
+    <script src="hotels.js"></script>
+    <script src="flights.js"></script>
+    <script src="upload.js"></script>
+    <script src="app_new.js"></script>
+</body>
+</html>
